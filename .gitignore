@@ -1,0 +1,18 @@
+# Virtualenv
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# Env
+.env
+
+# MySQL dumps
+*.sql
+
+# Alembic cache
+alembic/__pycache__/
+
+# VSCode
+.vscode/
